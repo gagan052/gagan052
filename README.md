@@ -12,11 +12,12 @@
  
 # 👨‍💻 About Me
 
-- 💼 **Full Stack Developer** at **CodeQuotient**, migrating a legacy EJS application to React
-- 🎓 **Computer Science** at Seth Jai Parkash Mukand Lal Institute of Engineering and Technology
-- 🧑‍💻 Previously **Java Backend Developer** on a client deployment at **Synergy-ML**
-- 📚 Focused on **React, Java, Spring Boot, DSA & Event-Driven Architecture**
-- 🎥 Planning to start a **YouTube channel** to share what I learn
+Hi, I'm Gagan 👋 I enjoy solving tricky problems and building things people can use.
+
+- 🧩 Into data structures, algorithms and coding challenges
+- 📚 Exploring Java, Spring Boot and Event-Driven Architecture
+- 🎥 Planning a YouTube channel to share what I learn
+- 🎶 Music fuels my coding
  
 ---
  
@@ -87,7 +88,6 @@
  
 <img align="right" height="200" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
  
-- 🎶 Music fuels my coding
 - 🌍 Believe in **Tech for Good**
 - 🧩 Love solving tricky problems
  
