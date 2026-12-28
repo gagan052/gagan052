@@ -16,7 +16,6 @@ Hi, I'm Gagan 👋 I enjoy solving tricky problems and building things people ca
 
 - 🧩 Into data structures, algorithms and coding challenges
 - 📚 Exploring Java and Event-Driven Architecture
-- 🎥 Planning a YouTube channel to share what I learn
 - 🎶 Music fuels my coding
  
 ---
