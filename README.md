@@ -26,6 +26,12 @@ Hi, I'm Gagan 👋 I enjoy solving tricky problems and building things people ca
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,js,ts,react,tailwind,html,css,nodejs,express,postgres,mongodb,kubernetes,gcp,git,gitlab,github&perline=9" />
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO"/>
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios"/>
+</p>
  
 ---
  
