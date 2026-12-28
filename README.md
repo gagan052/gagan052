@@ -1,6 +1,6 @@
 <!-- Animated Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F720&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Gagan+Saini+👋;Backend+Developer+(Java)+💻;Spring+Boot+%7C+MERN+Stack+⚙️;TCS+CodeVita+13+Round+2+Qualifier+🏆;DSA+Enthusiast+⚡" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F720&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Gagan+Saini+👋;Full+Stack+Developer+💻;Spring+Boot+%7C+MERN+Stack+⚙️;TCS+CodeVita+13+Round+2+Qualifier+🏆;DSA+Enthusiast+⚡" alt="Typing SVG" />
 </p>
  
 <!-- Banner -->
@@ -11,11 +11,11 @@
 ---
  
 # 👨‍💻 About Me
- 
-- 💼 **Backend Developer (Java)** at **Synergy-ML**, working on an automated 3D design platform
-- 🎓 **Computer Science** student at Seth Jai Parkash Mukand Lal Institute of Engineering and Technology
-- 🧑‍💻 Previously **Full Stack Engineer Intern (MERN)** at **CodeQuotient**
-- 📚 Focused on **Java, Spring Boot, DSA & Event-Driven Architecture**
+
+- 💼 **Full Stack Developer** at **CodeQuotient**, migrating a legacy EJS application to React
+- 🎓 **Computer Science** at Seth Jai Parkash Mukand Lal Institute of Engineering and Technology
+- 🧑‍💻 Previously **Java Backend Developer** on a client deployment at **Synergy-ML**
+- 📚 Focused on **React, Java, Spring Boot, DSA & Event-Driven Architecture**
 - 🎥 Planning to start a **YouTube channel** to share what I learn
  
 ---
@@ -29,18 +29,21 @@
 ---
  
 # 💼 Experience
- 
-### Backend Developer (Java) · Synergy-ML, Gurgaon
-*Jun 2026 – Present*
-- Building backend features with **Java and Spring Boot** for an automated 3D design platform
-- Working with domain models and ModelContext to manage building and spatial objects
-- Debugging geometry, null-reference, memory and solver issues
- 
-### Full Stack Engineer Intern · CodeQuotient, Panchkula
-*Mar 2026 – Jun 2026*
-- Built full-stack features with React, Node.js, Express and MongoDB
-- Implemented JWT authentication with role-based access control
-- Improved API performance by **30%** through query optimization and indexing
+
+### Full Stack Developer & MERN Intern · CodeQuotient, Panchkula
+*Mar 2026 – Present*
+- Migrated CodeQuotient's legacy EJS project to the latest React, rebuilding its frontend
+- Replaced server-rendered EJS views with reusable React components
+- Developed full-stack features with React, Node.js, Express and MongoDB
+- Built JWT authentication with role-based access control
+- Optimised MongoDB queries and implemented indexing strategies
+
+### Java Backend Developer · CodeQuotient, Client: Synergy-ML
+*Jun 2026 – Aug 2026*
+- Built backend features with **Java and Spring Boot** for a 3D design platform
+- Worked with domain models and ModelContext to manage building and spatial objects
+- Debugged geometry, null-reference, memory and solver issues
+- Worked with PostgreSQL, Git/GitLab, Kubernetes and Google Cloud
  
 ---
  
