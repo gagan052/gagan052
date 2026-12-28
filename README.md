@@ -56,7 +56,7 @@ Hi, I'm Gagan 👋 I enjoy solving tricky problems and building things people ca
  
 # 🚀 Featured Projects
  
-🔹 **[ZYNK](https://zynk-gagan.onrender.com/#/chat)** – Real-time private and group chat with online status, seen receipts and media sharing
+🔹 **[ZYNK](https://zynk-chat.onrender.com/#/chat)** – Real-time private and group chat with online status, seen receipts and media sharing
 `React` `TypeScript` `Node.js` `Express` `MongoDB` `Socket.IO` `Cloudinary`
  
 🔹 **[DevXcom](https://devxcom.dpdns.org/)** – Freelancing platform connecting freelancers with clients, with Stripe payments
