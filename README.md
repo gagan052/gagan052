@@ -1,6 +1,6 @@
 <!-- Animated Header -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F720&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Gagan+Saini+👋;Full+Stack+Developer+💻;Spring+Boot+%7C+MERN+Stack+⚙️;TCS+CodeVita+13+Round+2+Qualifier+🏆;DSA+Enthusiast+⚡" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=00F720&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Gagan+Saini+👋;Full+Stack+Developer+💻;Java+%7C+MERN+Stack+⚙️;TCS+CodeVita+13+Round+2+Qualifier+🏆;DSA+Enthusiast+⚡" alt="Typing SVG" />
 </p>
  
 <!-- Banner -->
@@ -15,7 +15,7 @@
 Hi, I'm Gagan 👋 I enjoy solving tricky problems and building things people can use.
 
 - 🧩 Into data structures, algorithms and coding challenges
-- 📚 Exploring Java, Spring Boot and Event-Driven Architecture
+- 📚 Exploring Java and Event-Driven Architecture
 - 🎥 Planning a YouTube channel to share what I learn
 - 🎶 Music fuels my coding
  
@@ -24,7 +24,7 @@ Hi, I'm Gagan 👋 I enjoy solving tricky problems and building things people ca
 # 🛠️ Tech Arsenal
  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,js,ts,react,tailwind,html,css,nodejs,express,postgres,mongodb,kubernetes,gcp,git,gitlab,github&perline=9" />
+  <img src="https://skillicons.dev/icons?i=java,js,ts,react,tailwind,html,css,nodejs,express,postgres,mongodb,kubernetes,gcp,git,gitlab,github&perline=9" />
 </p>
  
 ---
@@ -41,7 +41,7 @@ Hi, I'm Gagan 👋 I enjoy solving tricky problems and building things people ca
 
 ### Java Backend Developer · CodeQuotient, Client: Synergy-ML
 *Jun 2026 – Aug 2026*
-- Built backend features with **Java and Spring Boot** for a 3D design platform
+- Built backend features with **Java** for a 3D design platform
 - Worked with domain models and ModelContext to manage building and spatial objects
 - Debugged geometry, null-reference, memory and solver issues
 - Worked with PostgreSQL, Git/GitLab, Kubernetes and Google Cloud
